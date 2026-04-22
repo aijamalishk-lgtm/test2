@@ -1,0 +1,17 @@
+
+# виртуальное окружение
+venv/
+.env/
+
+# кеш Python
+pycache/
+*.pyc
+
+# база данных
+*.db
+
+# VS Code
+.vscode/
+
+# OS файлы
+.DS_Store
